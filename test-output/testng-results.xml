@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-26T22:30:44 IST" name="Suite" finished-at="2025-06-26T22:31:02 IST" duration-ms="18318">
+    <groups>
+    </groups>
+    <test started-at="2025-06-26T22:30:44 IST" name="chromeTest" finished-at="2025-06-26T22:30:58 IST" duration-ms="14319">
+      <class name="PracticeSET1.ParamTestInDiffrentBrowser">
+        <test-method is-config="true" signature="SetUp(java.lang.String)[pri:0, instance:PracticeSET1.ParamTestInDiffrentBrowser@74d1dc36]" started-at="2025-06-26T22:30:44 IST" name="SetUp" finished-at="2025-06-26T22:30:58 IST" duration-ms="13591" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="testLogo()[pri:1, instance:PracticeSET1.ParamTestInDiffrentBrowser@74d1dc36]" started-at="2025-06-26T22:30:58 IST" name="testLogo" finished-at="2025-06-26T22:30:58 IST" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogo -->
+        <test-method signature="testTitle()[pri:2, instance:PracticeSET1.ParamTestInDiffrentBrowser@74d1dc36]" started-at="2025-06-26T22:30:58 IST" name="testTitle" finished-at="2025-06-26T22:30:58 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:PracticeSET1.ParamTestInDiffrentBrowser@74d1dc36]" started-at="2025-06-26T22:30:58 IST" name="tearDown" finished-at="2025-06-26T22:30:58 IST" duration-ms="556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- PracticeSET1.ParamTestInDiffrentBrowser -->
+    </test> <!-- chromeTest -->
+    <test started-at="2025-06-26T22:30:44 IST" name="edgeTest" finished-at="2025-06-26T22:30:59 IST" duration-ms="15306">
+      <class name="PracticeSET1.ParamTestInDiffrentBrowser">
+        <test-method is-config="true" signature="SetUp(java.lang.String)[pri:0, instance:PracticeSET1.ParamTestInDiffrentBrowser@24569dba]" started-at="2025-06-26T22:30:44 IST" name="SetUp" finished-at="2025-06-26T22:30:57 IST" duration-ms="13138" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="testLogo()[pri:1, instance:PracticeSET1.ParamTestInDiffrentBrowser@24569dba]" started-at="2025-06-26T22:30:57 IST" name="testLogo" finished-at="2025-06-26T22:30:57 IST" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogo -->
+        <test-method signature="testTitle()[pri:2, instance:PracticeSET1.ParamTestInDiffrentBrowser@24569dba]" started-at="2025-06-26T22:30:57 IST" name="testTitle" finished-at="2025-06-26T22:30:58 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:PracticeSET1.ParamTestInDiffrentBrowser@24569dba]" started-at="2025-06-26T22:30:58 IST" name="tearDown" finished-at="2025-06-26T22:30:59 IST" duration-ms="1915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- PracticeSET1.ParamTestInDiffrentBrowser -->
+    </test> <!-- edgeTest -->
+    <test started-at="2025-06-26T22:30:44 IST" name="firefoxTest" finished-at="2025-06-26T22:31:02 IST" duration-ms="18318">
+      <class name="PracticeSET1.ParamTestInDiffrentBrowser">
+        <test-method is-config="true" signature="SetUp(java.lang.String)[pri:0, instance:PracticeSET1.ParamTestInDiffrentBrowser@70ed52de]" started-at="2025-06-26T22:30:44 IST" name="SetUp" finished-at="2025-06-26T22:31:01 IST" duration-ms="16956" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SetUp -->
+        <test-method signature="testLogo()[pri:1, instance:PracticeSET1.ParamTestInDiffrentBrowser@70ed52de]" started-at="2025-06-26T22:31:01 IST" name="testLogo" finished-at="2025-06-26T22:31:01 IST" duration-ms="57" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogo -->
+        <test-method signature="testTitle()[pri:2, instance:PracticeSET1.ParamTestInDiffrentBrowser@70ed52de]" started-at="2025-06-26T22:31:01 IST" name="testTitle" finished-at="2025-06-26T22:31:01 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:PracticeSET1.ParamTestInDiffrentBrowser@70ed52de]" started-at="2025-06-26T22:31:01 IST" name="tearDown" finished-at="2025-06-26T22:31:02 IST" duration-ms="1226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- PracticeSET1.ParamTestInDiffrentBrowser -->
+    </test> <!-- firefoxTest -->
+  </suite> <!-- Suite -->
+</testng-results>
